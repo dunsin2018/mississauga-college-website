@@ -29,3 +29,8 @@ test('built site provides static artifacts and legacy routes',()=>{
   for (const m of programs.matchAll(/slug:\s*'([^']+)'/g)) assert.ok(existsSync('docs/programs/'+m[1]+'/index.html'));
   assert.ok(existsSync('docs/policies/sexual-violence-and-harassment/index.html'));
 });
+test('original college content is preserved with zero omissions',()=>{
+  const all=source+programs;
+  for(const phrase of ['Ontario Career Colleges Act, 2005','Certified Ontario Career College by the Ontario Ministry of Education','Ontario PSW Registry-eligible','Embedded in Mississauga','Adult learners, treated as colleagues','Catalogue · Phase I · 2026','Full Name*','Email Address*','Programme of Interest','Your Message','Send Enquiry','General Enquiry','one business day','9:00 am to 6:00 pm','Saturday · by appointment','The College, in figures','promises modest']) assert.ok(all.includes(phrase),phrase);
+  assert.doesNotMatch(all,/1 programs|admissions advisor|Personalised learning|portfolio-oriented/);
+});

@@ -19,3 +19,10 @@ The original crest is retained from the College website. The following published
 - photo-1551288049-bebda4e38f71.webp: https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=82
 - photo-1552581234-26160f608093.webp: https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&w=1200&q=82
 - photo-1629654297299-c8506221ca97.webp: https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=1200&q=82
+
+Added December 22, 2026 under the Unsplash License (free commercial use, attribution not required; recorded here for provenance). Illustrative photography only; the people shown are not College students, instructors, or campus.
+
+- photo-1522202176988-66273c2fd55f.webp: https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=82&fm=webp (adult learners at a table with laptops; homepage admissions callout)
+- photo-1517245386807-bb43f82c33c4.webp: https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=82&fm=webp (advising conversation beside laptop and notebook; contact page)
+
+The brick campus hero (college-hero-0.webp) and PSW clinical image (college-program-1.webp) already in the repository are now used in the homepage hero and flagship PSW feature respectively, each once on the homepage, captioned as illustrative photography.

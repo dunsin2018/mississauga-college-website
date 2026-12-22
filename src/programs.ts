@@ -28,6 +28,8 @@ export const photos = {
     prep: asset('college-course-3.webp'),
     math: asset('college-course-4.webp'),
     team: asset('photo-1521737711867-e3b97375f902.webp'),
+    learners: asset('photo-1522202176988-66273c2fd55f.webp'),
+    advising: asset('photo-1517245386807-bb43f82c33c4.webp'),
     workplace: asset('photo-1542744173-8e7e53415bb0.webp'),
 };
 export const areas: Area[] = ['Healthcare', 'Technology', 'Business & Career', 'Academic Upgrading'];
@@ -40,11 +42,11 @@ const instalments = 'Ask admissions about instalment plans and total costs.';
 export const programs: Program[] = [
     {
         code: 'V-01', slug: 'personal-support-worker', name: 'Personal Support Worker (PSW)', area: 'Healthcare', type: 'Vocational',
-        description: 'Prepare to provide compassionate, person-centred care through classroom study, clinical laboratory instruction and supervised placement. The College lists its flagship program as aligned with the NACC curriculum and Ontario’s 2022 PSW training standard.',
-        hours: 700, format: 'In person · Weekday and weekend cohorts', credential: 'Personal Support Worker Certificate (NACC)', intake: 'Every 8 weeks · 18 seats per cohort (listed)', tuition: 6800,
+        description: 'The Personal Support Worker program is the College’s flagship vocational program, delivered in alignment with the National Association of Career Colleges (NACC) curriculum and the Ontario Personal Support Worker Training Standard (January 2022). Across fourteen modules of theory, supervised laboratory practice, and clinical placement, students prepare to provide compassionate, person-centred support to clients of all ages, including those experiencing cognitive impairment, physical disability, palliative needs, and complex mental health challenges. Graduates sit the NACC certification examination and prepare for employment across Ontario’s long-term care, home care, retirement, hospital, and community sectors.',
+        hours: 700, format: 'In person · Weekday and weekend cohorts', credential: 'Personal Support Worker Certificate (NACC) · Ontario PSW Registry-eligible', intake: 'Every 8 weeks · 18 seats per cohort (listed)', tuition: 6800,
         feeNote: 'Listed tuition only. Ask about all fees, payment terms and eligibility; no funding is guaranteed.',
         image: photos.psw,
-        highlights: ['NACC-aligned instruction across 14 academic modules', 'Clinical simulation and supervised placement', 'Care skills for diverse ages and care needs', 'Practitioner-led instruction and career preparation'],
+        highlights: ['NACC-Aligned Curriculum: fourteen modules built on the National Association of Career Colleges curriculum and the 2022 Ontario PSW Training Standard', 'Compassionate, Person-Centred: care for clients across the lifespan, including dementia, palliative, and complex mental health needs', 'Hospital-Grade Simulation Lab: practise transfers, vitals, and ADL care on clinical mannequins before placement', 'Cohorts Capped at Eighteen: one-to-one feedback during clinical skill checks and exam preparation'],
         curriculum: ['1. Support worker responsibilities, ethical practice and scope of work', '2. Canadian healthcare systems, care settings and accountability', '3. Core care concepts, inclusive practice and the lifespan', '4. Communication, professional boundaries and documentation', '5. Daily living support, hygiene, nutrition and dignity', '6. Household support, safe movement and infection control', '7. Family, caregiver and respite support', '8. Older adult care, mobility and aging', '9. Palliative support, comfort and loss', '10. Community-based care and home safety', '11. Long-term care and retirement settings', '12. Hospital and acute-care teamwork', '13. Dementia care and Gentle Persuasive Approaches', '14. Mental health, cognitive and behavioural conditions', 'Clinical: simulation assessments, supervised placement and NACC exam preparation'],
         audience: 'Career changers, recent school graduates, newcomers with caregiving experience and internationally educated healthcare workers exploring PSW training.',
         outcomes: 'Develop core caregiving, documentation, safety and communication competencies for long-term care, community, retirement and hospital contexts. Examination, registration and employment outcomes depend on meeting the applicable requirements.',
@@ -62,7 +64,7 @@ export const programs: Program[] = [
     {
         code: 'N-02', slug: 'psw-nacc-prep', name: 'PSW · NACC Exam Prep', area: 'Healthcare', type: 'Non-vocational',
         description: 'A review course for learners who have completed appropriate PSW training and are preparing for the NACC assessment. It is distinct from the full PSW vocational certificate.',
-        hours: 35, format: baseFormat, credential: 'NACC exam preparation', intake: 'Monthly', tuition: 1890, feeNote: 'Ask about the listed early-registration discount and payment plans.', image: photos.prep,
+        hours: 35, format: baseFormat, credential: 'NACC Certification examination readiness', intake: 'Monthly', tuition: 1890, feeNote: 'Ask about the listed early-registration discount and payment plans.', image: photos.prep,
         highlights: ['Theory review and simulated care skills', 'Timed mock examinations with feedback', 'Exam strategy and individual readiness review'],
         curriculum: ['Scope of practice, ethics and care documentation', 'Mobility, daily living skills and infection prevention', 'Clinical practice refresh, palliative and dementia care', 'Mock assessments, error review and exam coaching'],
         audience: 'Appropriately qualified PSW graduates preparing to sit the examination.',
@@ -71,7 +73,7 @@ export const programs: Program[] = [
     {
         code: 'N-03', slug: 'ged-math-prep', name: 'GED Math Preparation', area: 'Academic Upgrading', type: 'Non-vocational',
         description: 'Strengthen mathematical reasoning through adult-focused instruction, starting with numeracy and progressing to algebra, geometry, data analysis and timed practice.',
-        hours: 38, format: 'In person · Optional live virtual sessions', credential: 'Mathematics exam preparation', intake: recurring, tuition: 880, feeNote: 'Ask about flexible payments and current exam arrangements.', image: photos.math,
+        hours: 38, format: 'In person · Optional live virtual sessions', credential: 'GED Mathematical Reasoning readiness', intake: recurring, tuition: 880, feeNote: 'Ask about flexible payments and current exam arrangements.', image: photos.math,
         highlights: ['Diagnostic assessment and supportive learning', 'Arithmetic, algebra and data skills', 'Timed practice and test strategies'],
         curriculum: ['Fractions, percentages, ratios and word problems', 'Linear equations, functions, graphs and quadratics', 'Geometry, measurement, statistics and probability', 'Calculator use, pacing and practice assessments'],
         audience: 'Adult learners returning to education, newcomers and individuals strengthening foundational mathematics.',
@@ -90,7 +92,7 @@ export const programs: Program[] = [
     {
         code: 'N-05', slug: 'comptia-a-plus', name: 'CompTIA A+ Certification', area: 'Technology', type: 'Non-vocational',
         description: 'Prepare for IT support work through practical hardware, networking, operating-system, security and troubleshooting instruction.',
-        hours: 38, format: baseFormat, credential: 'CompTIA A+ exam preparation', intake: recurring, tuition: 1690, feeNote: 'Exam vouchers are extra.', image: asset('photo-1518770660439-4636190af475.webp'),
+        hours: 38, format: baseFormat, credential: 'CompTIA A+ examination readiness', intake: recurring, tuition: 1690, feeNote: 'Exam vouchers are extra.', image: asset('photo-1518770660439-4636190af475.webp'),
         highlights: ['Hands-on hardware labs', 'Preparation for the two core examinations', 'Testing-centre guidance'],
         curriculum: ['PC components, networks, mobile and cloud fundamentals', 'Hardware and network troubleshooting, printers and peripherals', 'Windows, macOS, Linux and mobile operating systems', 'Security, scripting and IT operations'],
         audience: 'Aspiring IT support technicians, help-desk professionals and career changers.',
@@ -109,7 +111,7 @@ export const programs: Program[] = [
     {
         code: 'N-07', slug: 'itil-foundation', name: 'ITIL Foundation', area: 'Technology', type: 'Non-vocational',
         description: 'Learn how service management connects IT operations to business needs through case studies and assessment practice.',
-        hours: 40, format: 'In person · Evening cohorts', credential: 'ITIL 4 Foundation exam preparation', intake: 'Every 6 weeks', tuition: 1290, feeNote: 'Exam voucher is extra.', image: asset('photo-1497366216548-37526070297c.webp'),
+        hours: 40, format: 'In person · Evening cohorts', credential: 'ITIL 4 Foundation examination readiness', intake: 'Every 6 weeks', tuition: 1290, feeNote: 'Exam voucher is extra.', image: asset('photo-1497366216548-37526070297c.webp'),
         highlights: ['Service management framework', 'Enterprise case studies', 'Timed practice papers'],
         curriculum: ['Service value, stakeholders and four dimensions', 'Value chain, governance and improvement', 'Incident, change and service request practices', 'Practice papers and examination readiness'],
         audience: 'IT support staff, business analysts, project managers and service desk leaders.',
@@ -182,11 +184,11 @@ export const programs: Program[] = [
 ];
 
 export const timeline = [
-    ['2012', 'College founded', 'Established in Mississauga.'],
-    ['2015', 'Pearson VUE', 'The College reports receiving testing-centre authorisation.'],
-    ['2017', 'IELTS testing', 'The College reports becoming an IELTS examination site.'],
-    ['2019', 'Data training', 'Big Data and ETL training introduced.'],
-    ['2024', 'PSW preparation', 'PSW examination-preparation offering introduced.'],
-    ['2026', 'Renewed catalogue', 'The College reports a refreshed identity and program catalogue.'],
+    ['2012', 'Founding', 'The College is established in Mississauga as a certified Ontario Career College by the Ontario Ministry of Education.'],
+    ['2015', 'Pearson VUE Authorisation', 'We become an authorised Pearson VUE testing centre, hosting professional certification examinations on-site.'],
+    ['2017', 'IELTS Partnership', 'Our premises are accredited as an IELTS testing centre, serving language-learners across Peel.'],
+    ['2019', 'Big Data Programme Launch', 'We introduce our flagship ETL / Big Data Testing Training Programme, developed with industry practitioners.'],
+    ['2024', 'PSW Programme Launch', 'Our NACC Personal Support Worker preparation programme joins the catalogue in response to regional demand.'],
+    ['2026', 'Phase I Redesign', 'The College consolidates its offering into three flagship programmes and launches a renewed identity.'],
 ];
 export const money = (amount: number) => new Intl.NumberFormat('en-CA', {style: 'currency', currency: 'CAD', maximumFractionDigits: 0}).format(amount);
