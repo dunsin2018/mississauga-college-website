@@ -108,7 +108,6 @@ function Home() {
         <section className="hero">
             <div className="hero-visual">
                 <Photo src={photos.campus} alt="Illustrative brick college building with students on the entrance steps in warm afternoon light" lazy={false}/>
-                <div className="image-caption">Illustrative photography</div>
             </div>
             <div className="hero-content">
                 <div className="hero-text">
@@ -139,7 +138,7 @@ function Home() {
             <div className="container split-feature">
                 <figure className="feature-figure">
                     <Photo src={photos.psw} alt="Illustrative personal support worker skills training in a clinical environment"/>
-                    <figcaption>Illustrative photography</figcaption>
+                    
                 </figure>
                 <div className="feature-copy"><Eyebrow>Flagship vocational program · V-01</Eyebrow><h2>Personal Support Worker</h2>
                     <p className="feature-hours"><em>700 contact hours</em> (Theory · Lab · Clinical)</p>
@@ -177,7 +176,7 @@ function Home() {
         </section>
         <section className="section">
             <div className="container admission-callout">
-                <figure className="callout-figure"><Photo src={photos.learners} alt="Illustrative adult learners working together at a table with laptops" lazy={false}/><figcaption>Illustrative photography</figcaption></figure>
+                <figure className="callout-figure"><Photo src={photos.learners} alt="Illustrative adult learners working together at a table with laptops" lazy={false}/></figure>
                 <div><Eyebrow>Admissions</Eyebrow><h2>Begin a conversation with the College.</h2><p>A brief enquiry is the quickest way to find out whether Mississauga College is the right place for your next chapter of study. We read every message personally.</p><p className="callout-contact"><a href="tel:+19052328626">+1 (905) 232-8626</a> · <a href="mailto:info@mississaugacollege.com">info@mississaugacollege.com</a></p><div className="button-row"><a href="#admissions" className="btn btn-navy">Request information <ArrowRight size={18}/></a><a href="#contact" className="text-link">Arrange a visit <ArrowRight size={18}/></a></div></div>
             </div>
         </section>
@@ -328,7 +327,7 @@ function Contact() {
             <div><span><strong>Office Hours</strong><br/>Monday to Friday · 9:00 am to 6:00 pm<br/>Saturday · by appointment</span></div>
             <div><span><strong>Accreditations</strong><br/>Certified Ontario Career College by the Ontario Ministry of Education. Authorised Pearson VUE and IELTS testing centre. Registered as a career college under the Ontario Career Colleges Act, 2005.</span></div>
           </div>
-          <figure className="contact-figure"><Photo src={photos.advising} alt="Illustrative advising conversation beside a laptop and notebook" lazy={false}/><figcaption>Illustrative photography</figcaption></figure>
+          <figure className="contact-figure"><Photo src={photos.advising} alt="Illustrative advising conversation beside a laptop and notebook" lazy={false}/></figure>
         </div>
       </div></section>
     </>;
